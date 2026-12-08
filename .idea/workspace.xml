@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e401f000-b478-49f7-bf31-fdfd53e008ac" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="e401f000-b478-49f7-bf31-fdfd53e008ac" name="Changes" comment="cambio de la sexta linea">
+      <change beforePath="$PROJECT_DIR$/ud1.md" beforeDir="false" afterPath="$PROJECT_DIR$/ud1.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -13,7 +13,71 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000004754501" />
+      <entry key="MS500" value="1.0151735641087505" />
+      <entry key="S2" value="1.709295559483187" />
+      <entry key="S5" value="2.9171759479897847" />
+      <entry key="S10" value="3.8143764717741644" />
+      <entry key="S30" value="6.523190396830681" />
+      <entry key="S60" value="9.700281108642004" />
+      <entry key="M2" value="13.518192489233673" />
+      <entry key="M5" value="18.284467283966762" />
+      <entry key="M10" value="20.775437617681895" />
+      <entry key="M15" value="21.75717579724857" />
+      <entry key="M30" value="22.828712338818125" />
+      <entry key="H1" value="23.401221231048634" />
+      <entry key="H2" value="23.69723953238979" />
+      <entry key="H4" value="23.847765810166187" />
+      <entry key="D1" value="23.974508067989223" />
+      <entry key="W1" value="23.996355354623596" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9330329919835035" />
+      <entry key="MS500" value="1.0012128180127806" />
+      <entry key="S2" value="1.7023917166529923" />
+      <entry key="S5" value="2.9110162882600013" />
+      <entry key="S10" value="3.8099119499646377" />
+      <entry key="S30" value="6.5209679595045165" />
+      <entry key="S60" value="9.698858987198191" />
+      <entry key="M2" value="13.517267637672104" />
+      <entry key="M5" value="18.28397197512911" />
+      <entry key="M10" value="20.775154627497695" />
+      <entry key="M15" value="21.756977629661005" />
+      <entry key="M30" value="22.8286080063998" />
+      <entry key="H1" value="23.40116765104344" />
+      <entry key="H2" value="23.6972123753973" />
+      <entry key="H4" value="23.84775213817483" />
+      <entry key="D1" value="23.974505776187595" />
+      <entry key="W1" value="23.996355026899664" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7,
@@ -32,7 +96,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "nueva-rama",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/deivy/OneDrive/Documents/ENTORNOS-DE-DESARROLLO",
@@ -77,7 +141,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="main" />
+                        <option value="nueva-rama" />
                       </list>
                     </value>
                   </entry>
@@ -91,7 +155,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="cambio" />
-    <option name="LAST_COMMIT_MESSAGE" value="cambio" />
+    <MESSAGE value="cambio de la sexta linea" />
+    <option name="LAST_COMMIT_MESSAGE" value="cambio de la sexta linea" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
