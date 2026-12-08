@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e401f000-b478-49f7-bf31-fdfd53e008ac" name="Changes" comment="">
+    <list default="true" id="e401f000-b478-49f7-bf31-fdfd53e008ac" name="Changes" comment="cambio de la sexta linea">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ud1.md" beforeDir="false" afterPath="$PROJECT_DIR$/ud1.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -13,7 +14,71 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="nueva-rama" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000044124164524" />
+      <entry key="MS500" value="1.089034369505252" />
+      <entry key="S2" value="1.793407357829423" />
+      <entry key="S5" value="2.4217992975247706" />
+      <entry key="S10" value="3.203698403604965" />
+      <entry key="S30" value="6.31301653866992" />
+      <entry key="S60" value="9.979909211444356" />
+      <entry key="M2" value="14.487520843369138" />
+      <entry key="M5" value="20.13825666007584" />
+      <entry key="M10" value="23.11485018245105" />
+      <entry key="M15" value="24.29374973109627" />
+      <entry key="M30" value="25.58441112872062" />
+      <entry key="H1" value="26.27570390185854" />
+      <entry key="H2" value="26.633609939996095" />
+      <entry key="H4" value="26.815729508342596" />
+      <entry key="D1" value="26.96913759375156" />
+      <entry key="W1" value="26.99558737832721" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9659405033251788" />
+      <entry key="MS500" value="1.0811505622085802" />
+      <entry key="S2" value="1.7895667219556113" />
+      <entry key="S5" value="2.4195474053727506" />
+      <entry key="S10" value="3.2018380379845066" />
+      <entry key="S30" value="6.311403813673028" />
+      <entry key="S60" value="9.978650831404025" />
+      <entry key="M2" value="14.486618538816126" />
+      <entry key="M5" value="20.13774605683385" />
+      <entry key="M10" value="23.114553051313603" />
+      <entry key="M15" value="24.293540365878517" />
+      <entry key="M30" value="25.58430020731276" />
+      <entry key="H1" value="26.275646757451316" />
+      <entry key="H2" value="26.633580930270497" />
+      <entry key="H4" value="26.815714891952315" />
+      <entry key="D1" value="26.96913514201088" />
+      <entry key="W1" value="26.995587027692196" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7,
@@ -77,7 +142,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="main" />
+                        <option value="nueva-rama" />
                       </list>
                     </value>
                   </entry>
@@ -91,7 +156,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="cambio" />
-    <option name="LAST_COMMIT_MESSAGE" value="cambio" />
+    <MESSAGE value="cambio de la sexta linea" />
+    <option name="LAST_COMMIT_MESSAGE" value="cambio de la sexta linea" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
