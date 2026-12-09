@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e401f000-b478-49f7-bf31-fdfd53e008ac" name="Changes" comment="cambio de la sexta linea">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="e401f000-b478-49f7-bf31-fdfd53e008ac" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -153,7 +151,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="origin/nueva-rama" />
+                        <option value="origin/main" />
                       </list>
                     </value>
                   </entry>
@@ -168,7 +166,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="cambio" />
     <MESSAGE value="cambio de la sexta linea" />
-    <option name="LAST_COMMIT_MESSAGE" value="cambio de la sexta linea" />
+    <MESSAGE value="l" />
+    <option name="LAST_COMMIT_MESSAGE" value="l" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
