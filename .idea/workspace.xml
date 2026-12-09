@@ -20,25 +20,37 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "JORFER22"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/JORFER22/apuntes-ed",
+    "accountId": "f2b67ea5-9950-401c-aabd-151543d938ca"
+  }
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000004754501" />
-      <entry key="MS500" value="1.0151735641087505" />
-      <entry key="S2" value="1.709295559483187" />
-      <entry key="S5" value="2.9171759479897847" />
-      <entry key="S10" value="3.8143764717741644" />
-      <entry key="S30" value="6.523190396830681" />
-      <entry key="S60" value="9.700281108642004" />
-      <entry key="M2" value="13.518192489233673" />
-      <entry key="M5" value="18.284467283966762" />
-      <entry key="M10" value="20.775437617681895" />
-      <entry key="M15" value="21.75717579724857" />
-      <entry key="M30" value="22.828712338818125" />
-      <entry key="H1" value="23.401221231048634" />
-      <entry key="H2" value="23.69723953238979" />
-      <entry key="H4" value="23.847765810166187" />
-      <entry key="D1" value="23.974508067989223" />
-      <entry key="W1" value="23.996355354623596" />
+      <entry key="MS100" value="1.000000100998197" />
+      <entry key="MS500" value="1.0562748460712736" />
+      <entry key="S2" value="2.415531880048708" />
+      <entry key="S5" value="4.569350744494409" />
+      <entry key="S10" value="6.2636940676334305" />
+      <entry key="S30" value="9.712435368180833" />
+      <entry key="S60" value="13.137137192570648" />
+      <entry key="M2" value="17.14304919281555" />
+      <entry key="M5" value="22.087932650737027" />
+      <entry key="M10" value="24.665040567026185" />
+      <entry key="M15" value="25.68039112564154" />
+      <entry key="M30" value="26.788580938049236" />
+      <entry key="H1" value="27.380690936701114" />
+      <entry key="H2" value="27.686854272204098" />
+      <entry key="H4" value="27.842542640716548" />
+      <entry key="D1" value="27.973633254047407" />
+      <entry key="W1" value="27.99623027566699" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -60,23 +72,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9330329919835035" />
-      <entry key="MS500" value="1.0012128180127806" />
-      <entry key="S2" value="1.7023917166529923" />
-      <entry key="S5" value="2.9110162882600013" />
-      <entry key="S10" value="3.8099119499646377" />
-      <entry key="S30" value="6.5209679595045165" />
-      <entry key="S60" value="9.698858987198191" />
-      <entry key="M2" value="13.517267637672104" />
-      <entry key="M5" value="18.28397197512911" />
-      <entry key="M10" value="20.775154627497695" />
-      <entry key="M15" value="21.756977629661005" />
-      <entry key="M30" value="22.8286080063998" />
-      <entry key="H1" value="23.40116765104344" />
-      <entry key="H2" value="23.6972123753973" />
-      <entry key="H4" value="23.84775213817483" />
-      <entry key="D1" value="23.974505776187595" />
-      <entry key="W1" value="23.996355026899664" />
+      <entry key="MS100" value="0.9330330857698116" />
+      <entry key="MS500" value="1.0407399438588554" />
+      <entry key="S2" value="2.390456761443707" />
+      <entry key="S5" value="4.546551299870272" />
+      <entry key="S10" value="6.247878779878435" />
+      <entry key="S30" value="9.705479909056493" />
+      <entry key="S60" value="13.133204270264553" />
+      <entry key="M2" value="17.140829295462492" />
+      <entry key="M5" value="22.0869083799404" />
+      <entry key="M10" value="24.664490924573194" />
+      <entry key="M15" value="25.680014661078665" />
+      <entry key="M30" value="26.788387177957507" />
+      <entry key="H1" value="27.38059256992154" />
+      <entry key="H2" value="27.68680470316165" />
+      <entry key="H4" value="27.84251775797858" />
+      <entry key="D1" value="27.973629093127357" />
+      <entry key="W1" value="27.9962296809099" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -96,10 +108,10 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "nueva-rama",
+    "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/deivy/OneDrive/Documents/ENTORNOS-DE-DESARROLLO",
+    "last_opened_file_path": "C:/Users/deivy/OneDrive/Documents/apuntes-ed-clase",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
