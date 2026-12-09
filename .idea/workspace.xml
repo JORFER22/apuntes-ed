@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e401f000-b478-49f7-bf31-fdfd53e008ac" name="Changes" comment="cambio de la sexta linea">
-      <change beforePath="$PROJECT_DIR$/ud1.md" beforeDir="false" afterPath="$PROJECT_DIR$/ud1.md" afterDir="false" />
-    </list>
+    <list default="true" id="e401f000-b478-49f7-bf31-fdfd53e008ac" name="Changes" comment="nueva linea desde clase" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -34,23 +32,23 @@
 }]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000100998197" />
-      <entry key="MS500" value="1.0562748460712736" />
-      <entry key="S2" value="2.415531880048708" />
-      <entry key="S5" value="4.569350744494409" />
-      <entry key="S10" value="6.2636940676334305" />
-      <entry key="S30" value="9.712435368180833" />
-      <entry key="S60" value="13.137137192570648" />
-      <entry key="M2" value="17.14304919281555" />
-      <entry key="M5" value="22.087932650737027" />
-      <entry key="M10" value="24.665040567026185" />
-      <entry key="M15" value="25.68039112564154" />
-      <entry key="M30" value="26.788580938049236" />
-      <entry key="H1" value="27.380690936701114" />
-      <entry key="H2" value="27.686854272204098" />
-      <entry key="H4" value="27.842542640716548" />
-      <entry key="D1" value="27.973633254047407" />
-      <entry key="W1" value="27.99623027566699" />
+      <entry key="MS100" value="1.0121754762654334" />
+      <entry key="MS500" value="1.5161518352706542" />
+      <entry key="S2" value="3.749679118961854" />
+      <entry key="S5" value="6.106346103297532" />
+      <entry key="S10" value="8.171100441615287" />
+      <entry key="S30" value="13.418072456849238" />
+      <entry key="S60" value="18.14622469996723" />
+      <entry key="M2" value="23.390205373283287" />
+      <entry key="M5" value="29.621443808385642" />
+      <entry key="M10" value="32.83715833749726" />
+      <entry key="M15" value="34.103621380451706" />
+      <entry key="M30" value="35.486633009016195" />
+      <entry key="H1" value="36.22609242808448" />
+      <entry key="H2" value="36.60861774248657" />
+      <entry key="H4" value="36.80318603808888" />
+      <entry key="D1" value="36.96704037064694" />
+      <entry key="W1" value="36.99528761143838" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -72,23 +70,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9330330857698116" />
-      <entry key="MS500" value="1.0407399438588554" />
-      <entry key="S2" value="2.390456761443707" />
-      <entry key="S5" value="4.546551299870272" />
-      <entry key="S10" value="6.247878779878435" />
-      <entry key="S30" value="9.705479909056493" />
-      <entry key="S60" value="13.133204270264553" />
-      <entry key="M2" value="17.140829295462492" />
-      <entry key="M5" value="22.0869083799404" />
-      <entry key="M10" value="24.664490924573194" />
-      <entry key="M15" value="25.680014661078665" />
-      <entry key="M30" value="26.788387177957507" />
-      <entry key="H1" value="27.38059256992154" />
-      <entry key="H2" value="27.68680470316165" />
-      <entry key="H4" value="27.84251775797858" />
-      <entry key="D1" value="27.973629093127357" />
-      <entry key="W1" value="27.9962296809099" />
+      <entry key="MS100" value="0.9844974776705331" />
+      <entry key="MS500" value="1.5075901686334998" />
+      <entry key="S2" value="3.742656973166743" />
+      <entry key="S5" value="6.100571461655825" />
+      <entry key="S10" value="8.165453126223928" />
+      <entry key="S30" value="13.413091719881214" />
+      <entry key="S60" value="18.142673875624865" />
+      <entry key="M2" value="23.387954149221947" />
+      <entry key="M5" value="29.620335726288335" />
+      <entry key="M10" value="32.836551672982765" />
+      <entry key="M15" value="34.10320314582192" />
+      <entry key="M30" value="35.48641636244474" />
+      <entry key="H1" value="36.22598209164534" />
+      <entry key="H2" value="36.608562053475005" />
+      <entry key="H4" value="36.80315806112112" />
+      <entry key="D1" value="36.96703568922566" />
+      <entry key="W1" value="36.995286942205986" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -168,7 +166,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="cambio" />
     <MESSAGE value="cambio de la sexta linea" />
-    <option name="LAST_COMMIT_MESSAGE" value="cambio de la sexta linea" />
+    <MESSAGE value="nueva linea desde clase" />
+    <option name="LAST_COMMIT_MESSAGE" value="nueva linea desde clase" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
